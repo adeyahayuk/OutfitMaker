@@ -1,0 +1,373 @@
+/* ==========================================================
+   OutfitMaker - Landing Page Styles (Editorial Full Width)
+   ========================================================== */
+
+.navbar-public-links a {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7A756E;
+  transition: color 0.2s ease;
+}
+
+.navbar-public-links a:hover {
+  color: #1A1A1A;
+}
+
+/* Hero Section Full Width */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  padding: 96px 0 88px;
+  background-color: #FAF9F6;
+  border-bottom: 1px solid var(--border-beige);
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 75%;
+  height: 100%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(250, 249, 246, 1) 0%,
+      rgba(250, 249, 246, 0.85) 28%,
+      rgba(250, 249, 246, 0.1) 100%
+    ),
+    url('../images/hero-wardrobe.jpg?v=3') right center / cover no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  max-width: 560px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4.2vw, 3.35rem);
+  font-weight: 500;
+  line-height: 1.12;
+  margin-bottom: 18px;
+  color: #1A1A1A;
+}
+
+.hero-subtitle {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #5C5852;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero-btn-outline {
+  background-color: #FFFFFF;
+  border-color: var(--border-beige);
+  color: #1A1A1A;
+}
+
+.hero-btn-outline:hover {
+  border-color: #1A1A1A;
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+}
+
+/* Section Umum Landing */
+.landing-section {
+  padding: 76px 0;
+  background-color: #FAF9F6;
+}
+
+.landing-section-alt {
+  background-color: #F4F1EA;
+  border-top: 1px solid var(--border-beige);
+  border-bottom: 1px solid var(--border-beige);
+}
+
+.landing-cta-section {
+  padding: 64px 0 84px;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+.section-kicker {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8A847C;
+  margin-bottom: 10px;
+}
+
+.section-header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
+  font-weight: 500;
+  color: #1A1A1A;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  color: #6E6A64;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+/* Grid 3 Kolom Fitur & Cara Kerja */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-beige);
+  border-radius: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.feature-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.feature-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 0;
+  background-color: #FAF9F6;
+  border: 1px solid var(--border-beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1A1A1A;
+}
+
+.feature-tag {
+  background-color: #F4F1EA;
+  border: 1px solid var(--border-beige);
+  padding: 5px 10px;
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6E6A64;
+}
+
+.feature-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #1A1A1A;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #6E6A64;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.feature-footer-pill {
+  background-color: #FAF9F6;
+  border: 1px solid var(--border-beige);
+  padding: 10px 14px;
+  border-radius: 0;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #6E6A64;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.feature-pill-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.feature-mini-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.feature-mini-tags span {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-beige);
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  color: #6E6A64;
+}
+
+/* Langkah Cara Kerja */
+.step-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-beige);
+  border-radius: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.step-number {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  font-weight: 400;
+  color: #D6CFC4;
+  line-height: 1;
+}
+
+.step-icon-box {
+  width: 34px;
+  height: 34px;
+  background-color: #FAF9F6;
+  border: 1px solid var(--border-beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6E6A64;
+}
+
+.step-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #1A1A1A;
+}
+
+.step-kicker {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8A847C;
+  margin-bottom: 4px;
+}
+
+.step-card p {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #6E6A64;
+}
+
+.step-note {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #F0ECE5;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6E6A64;
+}
+
+/* CTA Banner Bawah */
+.cta-banner {
+  background: linear-gradient(135deg, #1E1C1A 0%, #141312 100%);
+  color: #FFFFFF;
+  border-radius: 0;
+  padding: 68px 32px;
+  text-align: center;
+}
+
+.cta-kicker {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #9E9A94;
+  margin-bottom: 14px;
+}
+
+.cta-banner h2 {
+  font-family: var(--font-serif);
+  color: #FFFFFF;
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.cta-banner p {
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 520px;
+  margin: 0 auto 28px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.cta-banner .btn-cta-white {
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+  border-color: #FFFFFF;
+  padding: 13px 28px;
+}
+
+.cta-banner .btn-cta-white:hover {
+  background-color: #F4F1EA;
+  border-color: #F4F1EA;
+}
+
+.cta-sublink {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #B8B3AC;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cta-sublink:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 900px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding: 64px 0 56px;
+  }
+}
